@@ -11,12 +11,7 @@
             "custom_model_data": {
                 "strings": ["subtle_tweaks:glint_coin"]
             },
-            "enchantment_glint_override": true,
-            "consumable": {
-                "consume_seconds": 3,
-                "animation": "eat",
-                "sound": "block.anvil.place"
-            }
+            "enchantment_glint_override": true
         }
     },
     "type": "minecraft:crafting_shapeless",
